@@ -1,0 +1,14 @@
+@page { margin: 18mm; }
+
+header, footer, nav { display: none !important; }
+
+body {
+  font-size: 11pt;
+  color: #000;
+  background: #fff;
+}
+
+a::after {
+  content: " (" attr(href) ")";
+  font-size: 9pt;
+}

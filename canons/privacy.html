@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Privacy — Canons · canons.dev</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/assets/print.css" media="print">
+</head>
+
+<body>
+  <header>
+    <nav>
+      <a class="brand" href="/">canons.dev</a>
+      <a href="/canons/">Canons</a>
+      <a href="/tools/">Tools</a>
+      <a href="/profiles/">Profiles</a>
+      <span class="spacer"></span>
+      <span class="badge">Canon</span>
+    </nav>
+  </header>
+
+  <main class="narrow">
+    <h1>Privacy</h1>
+    <p class="canon-id">Canon ID: <code>privacy.core.v1</code></p>
+
+    <section>
+      <h2>Statement</h2>
+      <p>
+        User data MUST remain under the explicit control of the user.
+        Collection MUST be minimized, consent MUST be explicit, and deletion MUST be verifiable.
+      </p>
+    </section>
+
+    <section>
+      <h2>Rationale</h2>
+      <p>
+        Privacy is not a feature; it is an architectural property. If a system cannot prove what it
+        stores, why it stores it, and how it deletes it, the system is not privacy-preserving.
+      </p>
+    </section>
+
+    <section>
+      <h2>Requirements</h2>
+      <ul>
+        <li>PII MUST NOT be logged.</li>
+        <li>Consent MUST be explicit and revocable.</li>
+        <li>Data minimization MUST be enforced by design, not policy.</li>
+        <li>Export MUST be complete and usable.</li>
+        <li>Deletion MUST remove all primary and derived copies (including caches).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Tooling expectations</h2>
+      <ul>
+        <li>Static data-flow analysis (identify sources → sinks)</li>
+        <li>PII scanners for logs and telemetry payloads</li>
+        <li>Export/deletion verification tests (black-box + white-box)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Versioning</h2>
+      <p>
+        Breaking changes require a new major version.
+        Minor versions may clarify wording or add non-breaking requirements.
+      </p>
+    </section>
+
+    <hr>
+
+    <p class="meta">
+      Next: <a href="/canons/security.html">Security</a> ·
+      Index: <a href="/canons/">All canons</a>
+    </p>
+  </main>
+
+  <footer>
+    <div class="inner">
+      <div>canons.dev · Static · Open · Verifiable</div>
+      <div class="meta"><code>privacy.core.v1</code></div>
+    </div>
+  </footer>
+</body>
+</html>

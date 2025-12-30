@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Performance — Canons · canons.dev</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/assets/print.css" media="print">
+</head>
+<body>
+  <header><nav>
+    <a class="brand" href="/">canons.dev</a>
+    <a href="/canons/">Canons</a><a href="/tools/">Tools</a><a href="/profiles/">Profiles</a>
+    <span class="spacer"></span><span class="badge">Canon</span>
+  </nav></header>
+
+  <main class="narrow">
+    <h1>Performance</h1>
+    <p class="canon-id">Canon ID: <code>dev.canons.performance</code></p>
+
+    <h2>Statement</h2>
+    <p>Systems MUST define an explicit threat model and enforce secure defaults across all trust boundaries.</p>
+
+    <h2>Rationale</h2>
+    <p>Security properties are not emergent; they must be designed, constrained, and verified.</p>
+
+    <h2>Requirements</h2>
+    <ul>
+      <li>Threat model MUST be documented and versioned.</li>
+      <li>Key management MUST be explicit (generation, storage, rotation, revocation).</li>
+      <li>Cryptographic primitives MUST be approved and auditable.</li>
+      <li>Attack surface MUST be minimized and measurable.</li>
+    </ul>
+
+    <h2>Tooling expectations</h2>
+    <ul>
+      <li>Dependency and CVE auditing</li>
+      <li>Crypto usage linting</li>
+      <li>Configuration hardening checks</li>
+    </ul>
+
+    <hr>
+    <p class="meta">Index: <a href="/canons/">All canons</a></p>
+  </main>
+
+  <footer><div class="inner">
+    <div>canons.dev · Static · Open · Verifiable</div>
+    <div class="meta"><code>dev.canons.performance</code></div>
+  </div></footer>
+</body>
+</html>
